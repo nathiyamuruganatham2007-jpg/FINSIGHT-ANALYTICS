@@ -609,8 +609,7 @@ with st.sidebar:
 
     st.divider()
 
-    st.caption("FINSIGHT ANALYTICS")
-    st.caption("Educational Machine Learning Project")
+    
 
 # =====================================================
 # 9. DASHBOARD
