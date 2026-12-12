@@ -537,6 +537,7 @@ def make_chart_layout(fig, height=320):
 
 
 
+
 # =====================================================
 # 8. SIDEBAR NAVIGATION
 # =====================================================
@@ -581,37 +582,82 @@ with st.sidebar:
 
     st.markdown("---")
 
-    # SYSTEM STATUS
-    st.markdown(f"""
-    <div style="background:#192D44;border:1px solid #36506B;
-                padding:14px;border-radius:10px;">
+    # ABOUT FINSIGHT
+    st.markdown("""
+    <div style="
+        background:linear-gradient(145deg,#192D44,#111D31);
+        border:1px solid #36506B;
+        padding:16px;
+        border-radius:13px;
+        margin-top:8px;
+    ">
 
-        <div style="color:#42D9CF;font-size:11px;font-weight:800;">
-            SYSTEM STATUS
+        <div style="
+            color:#42D9CF;
+            font-size:11px;
+            font-weight:800;
+            letter-spacing:1.5px;
+            margin-bottom:13px;
+        ">
+            ABOUT FINSIGHT
         </div>
 
-        <div style="color:#FFFFFF;font-size:12px;margin-top:10px;">
-            ● Sentiment model loaded
+        <div style="
+            color:#FFFFFF;
+            font-size:15px;
+            font-weight:700;
+            margin-bottom:8px;
+        ">
+            Financial Intelligence
         </div>
 
-        <div style="color:#B4C6D9;font-size:11px;margin-top:5px;">
-            TF-IDF + Logistic Regression
+        <div style="
+            color:#B4C6D9;
+            font-size:11px;
+            line-height:1.7;
+        ">
+            A machine learning platform for analyzing
+            financial news sentiment and exploring
+            stock market movements.
         </div>
 
-        <div style="color:#FFFFFF;font-size:12px;margin-top:10px;">
-            ● XGBoost market model
+        <hr style="border-color:#36506B;margin:15px 0;">
+
+        <div style="
+            color:#42D9CF;
+            font-size:10px;
+            font-weight:800;
+            letter-spacing:1px;
+            margin-bottom:12px;
+        ">
+            PLATFORM FEATURES
         </div>
 
-        <div style="color:#B4C6D9;font-size:11px;margin-top:5px;">
-            {"Loaded" if market_model is not None else "Not available"}
+        <div style="color:#FFFFFF;font-size:12px;margin-bottom:11px;">
+            ◈ Financial News Analysis
         </div>
 
-        <div style="color:#FFFFFF;font-size:12px;margin-top:10px;">
-            ● Market data connection
+        <div style="color:#FFFFFF;font-size:12px;margin-bottom:11px;">
+            ◈ Sentiment Classification
         </div>
 
-        <div style="color:#B4C6D9;font-size:11px;margin-top:5px;">
-            Yahoo Finance
+        <div style="color:#FFFFFF;font-size:12px;margin-bottom:11px;">
+            ◈ Market Movement Prediction
+        </div>
+
+        <div style="color:#FFFFFF;font-size:12px;">
+            ◈ Interactive Market Dashboard
+        </div>
+
+        <hr style="border-color:#36506B;margin:15px 0;">
+
+        <div style="
+            color:#8195AC;
+            font-size:9px;
+            text-align:center;
+            letter-spacing:1px;
+        ">
+            FINSIGHT ANALYTICS
         </div>
 
     </div>
@@ -619,9 +665,16 @@ with st.sidebar:
 
     # FOOTER
     st.markdown("""
-    <div style="margin-top:25px;color:#9AAFC6;font-size:10px;">
-        FINSIGHT ANALYTICS<br>
-        MARKET INTELLIGENCE PLATFORM
+    <div style="
+        margin-top:20px;
+        color:#8195AC;
+        font-size:9px;
+        text-align:center;
+        line-height:1.7;
+    ">
+        FINANCIAL NEWS & MARKET INTELLIGENCE
+        <br>
+        Educational Machine Learning Project
     </div>
     """, unsafe_allow_html=True)
 
