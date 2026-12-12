@@ -17,8 +17,8 @@ from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent
 
 # Existing sentiment models
-model = joblib.load(BASE_DIR / "sentiment_model.pkl")
-vectorizer = joblib.load(BASE_DIR / "tfidf_vectorizer.pkl")
+model = joblib.load(BASE_DIR / "models" / "sentiment_model.pkl")
+vectorizer = joblib.load(BASE_DIR / "models" / "tfidf_vectorizer.pkl")
 
 # Existing trained XGBoost market model
 MARKET_MODEL_PATH = BASE_DIR / "models" / "market_model.pkl"
