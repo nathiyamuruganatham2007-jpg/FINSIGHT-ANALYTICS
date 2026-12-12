@@ -1367,17 +1367,24 @@ elif page == "Market Prediction":
         )
 
        
-prediction_company = st.selectbox(
-    "Choose a stock for prediction",
-    list(STOCK_OPTIONS.keys()),
-    key="prediction_company"
-)
 
-prediction_symbol = STOCK_OPTIONS[prediction_company]
+    else:
+        st.markdown(
+            '<div class="section-heading">PREDICTION SETTINGS</div>',
+            unsafe_allow_html=True
+        )
 
+        prediction_company = st.selectbox(
+            "Choose a stock for prediction",
+            list(STOCK_OPTIONS.keys()),
+            key="prediction_company"
+        )
+
+        prediction_symbol = STOCK_OPTIONS[prediction_company]
 
         with st.spinner("Retrieving the latest available market data..."):
             prediction_data = get_stock_data(prediction_symbol, "3mo")
+
 
         if prediction_data.empty:
             st.warning(
