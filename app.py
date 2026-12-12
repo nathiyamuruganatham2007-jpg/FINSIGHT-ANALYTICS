@@ -1368,11 +1368,7 @@ elif page == "Market Prediction":
 
        
 
-    else:
-        st.markdown(
-            '<div class="section-heading">PREDICTION SETTINGS</div>',
-            unsafe_allow_html=True
-        )
+    
 
         prediction_company = st.selectbox(
             "Choose a stock for prediction",
