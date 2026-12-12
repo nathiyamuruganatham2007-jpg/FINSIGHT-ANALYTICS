@@ -1366,12 +1366,15 @@ elif page == "Market Prediction":
             unsafe_allow_html=True
         )
 
-        prediction_company = st.selectbox(
-            "Choose a stock for prediction",
-            list(WATCHLIST.keys()),
-            key="prediction_company"
-        )
-        prediction_symbol = WATCHLIST[prediction_company]
+       
+prediction_company = st.selectbox(
+    "Choose a stock for prediction",
+    list(STOCK_OPTIONS.keys()),
+    key="prediction_company"
+)
+
+prediction_symbol = STOCK_OPTIONS[prediction_company]
+
 
         with st.spinner("Retrieving the latest available market data..."):
             prediction_data = get_stock_data(prediction_symbol, "3mo")
